@@ -1,1 +1,6 @@
 hello....
+ssh = secure shell which is used to get access over the terminal of another computer using their username, hostname and password,port
+     command:  ssh username@hostname -p portnumber
+cat - = this command will be waiting for an input but if we 
+use this command cat ./- this will open the file in the current directory which is named as "-".
+if a file name contains spaces then we can use quotation marks to open the file ex: cat "my file.txt" or cat "./--spaces in filename--"
