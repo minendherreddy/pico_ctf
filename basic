@@ -1,6 +1,22 @@
-hello....
+hello..
 ssh = secure shell which is used to get access over the terminal of another computer using their username, hostname and password,port
      command:  ssh username@hostname -p portnumber
 cat - = this command will be waiting for an input but if we 
 use this command cat ./- this will open the file in the current directory which is named as "-".
 if a file name contains spaces then we can use quotation marks to open the file ex: cat "my file.txt" or cat "./--spaces in filename--"
+
+ls -a used to display all the hidden files in a directory.
+
+file filename = used to check which type of file it is.
+find . -type f -size 1033c = will search for the file of type regular and size 1033c here c means bytes.
+find / -type f -user bandit7 -group bandit6 -size 33c = this will search the file in entire root with provided user and the group and size.
+
+grep "something" filename = used to find the pattern to search in the file.
+grep -i "something" filename = same but will consider the case-sensitivity.
+grep -r "  " directory/ = search for the pattern recursively in the whole directory.
+
+Command	Meaning
+uniq	Removes adjacent duplicate lines
+uniq -u	Displays lines occurring once
+uniq -d	Displays repeated lines
+uniq -c	Counts occurrences
