@@ -23,6 +23,12 @@ How the TLS connection works
    
    OpenSSL can now exchange application data through the encrypted TLS connection.
 
+
+
 nmap:port scanning tool used to identify which ports are open and which are closed.
 
 nmap -p 30001-30002 localhost : this will perform portscanning from 30001 to 30002 in the server localhost 
+
+
+
+ssh bandit18@bandit.labs.overthewire.org -p 2220 cat readme = this will execute the command cat readme without getting the terminal of that bandit18.
