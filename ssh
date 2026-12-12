@@ -1,2 +1,28 @@
 ssh -i sshprivat.key username@localhost = will connect to another user in the same server like:bandit which means from user bandit13 we are connecting 
                                          to user bandit14 using ssh private key.
+scp -P 2220 bandit13@bandit.labs.overthewire.org:~/sshkey.private . = scp(secure copy protocol) which is used to copy files from one user to another user.
+nc stands for Netcat.
+Netcat is a networking utility that allows you to establish connections and send or receive data through network ports.
+
+nc localhost 3000 = which is used to establish a TCP connection between our machine and service listening on the port 3000.
+
+SSL (Secure Sockets Layer) and its successor TLS (Transport Layer Security) are protocols that help protect data while it travels across a network.
+openssl s_client -connect localhost:30001 = this command is used to connect to listening port using ssl and tls protocols.
+
+How the TLS connection works
+1. Your command starts
+   
+   openssl s_client -connect localhost:30001
+2. TCP connection
+   
+   Your machine establishes a TCP connection to 127.0.0.1:30001.
+3. TLS handshake
+   
+   The client and server negotiate TLS parameters, authenticate the server using its certificate where applicable, and establish session keys.
+4. Secure connection established
+   
+   OpenSSL can now exchange application data through the encrypted TLS connection.
+
+nmap:port scanning tool used to identify which ports are open and which are closed.
+
+nmap -p 30001-30002 localhost : this will perform portscanning from 30001 to 30002 in the server localhost 
