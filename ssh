@@ -1,0 +1,2 @@
+ssh -i sshprivat.key username@localhost = will connect to another user in the same server like:bandit which means from user bandit13 we are connecting 
+                                         to user bandit14 using ssh private key.
