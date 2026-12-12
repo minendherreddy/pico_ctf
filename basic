@@ -1,5 +1,5 @@
 hello..
-ssh = secure shell which is used to get access over the terminal of another computer using their username, hostname and password,port
+ssh = seZcure shell which is used to get access over the terminal of another computer using their username, hostname and password,port
      command:  ssh username@hostname -p portnumber
 cat - = this command will be waiting for an input but if we 
 use this command cat ./- this will open the file in the current directory which is named as "-".
@@ -20,3 +20,13 @@ uniq	Removes adjacent duplicate lines
 uniq -u	Displays lines occurring once
 uniq -d	Displays repeated lines
 uniq -c	Counts occurrences
+
+strings "filename" = used to find out the readable text from a file.
+echo "   " | base64 -d = which is used to decode base64 text.
+
+echo " " | tr 'A-Za-Z' 'N-ZA-Mn-za-m' = this is used for both decoding and encoding the rot13.
+
+xxd -r filename == which is used to reverse the hexdump values in the file into  binary format.
+gzip -d filename.gz = used to unzip the gzip file.
+bzip2 -d data.bz2 == same but unzipping the binary zip file.
+tar -xf data.tar = used to extract the archive files (-x will represent extract and -f will represent the file specified)
