@@ -1,0 +1,16 @@
+RSA = asymmetric cryptographic algorithm uses two keys public and private key.
+        public key = used for encryption.
+        private key = used for decryption.
+exiftool == which is forensics tool which is used to get the metadata from an image or a file. 
+            ex: comments etc..
+xxd -r -p file_in_hex > output_file.
+xxd -p filename = which is used to convert the contents in the file to hexa decimal format.
+python.fromhex() = converts hex value into bytes.
+
+bytes= flag.encode() == strings to bytes.
+strings = flag.decode() == bytes to strings.
+
+In MD5 = 32 characters.
+In sha-1= 40 characters.
+In sha-256 = 64 characters.
+IN
