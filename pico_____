@@ -34,3 +34,9 @@ B = 2
 C = 3
 ...
 Z = 26
+
+
+openssl req -in filename.csr -noout -text = this to used the get the contents of the csr file.
+
+steghide = is a tool which is used to extract the hidden information in a image.
+steghide extract -sf filename.jpg this is the command.
