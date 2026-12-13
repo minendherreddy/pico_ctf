@@ -13,4 +13,24 @@ strings = flag.decode() == bytes to strings.
 In MD5 = 32 characters.
 In sha-1= 40 characters.
 In sha-256 = 64 characters.
-IN
+
+john --format=Raw-MD5 --wordlist=/usr/share/wordlists/rockyou.txt hash.txt = ohn the Ripper (John) is a password-cracking and password-auditing tool.
+              Raw-SHA1 For sha-1(40 hex characters)
+              Raw-SHA256 For sha-256 (60 hex characters).
+It can take a password hash and try to find the original password by testing different password candidates.
+
+FOR RSA= we can use factorDB to get the prime factors of N (p,q).
+
+echo "   " | tr 'a-z' 'n-za-m' = which is used for ROT13 ( ROTATION OF EVERY CHARACTER BY 13).
+xdg-open  file.png = which is used to open an png image.
+
+cyberchef == used for all kind of transformation.
+
+
+1. A1Z26 cipher
+The mapping is straightforward:
+A = 1
+B = 2
+C = 3
+...
+Z = 26
