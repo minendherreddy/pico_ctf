@@ -1,0 +1,21 @@
+hello....
+
+Normally, a website should display your input as plain text.
+But here, the server interprets your input as a template expression and calculates the multiplication.
+This is called Server-Side Template Injection (SSTI).
+
+Websites use robots.txt to tell search engine crawlers which pages they should or shouldn't access.
+
+for any website we can get apacheserver file from .htaccess.
+
+
+
+Understanding HTTP methods
+GET	Retrieves webpage content.
+POST	Sends data to the server.
+HEAD	Retrieves response headers without the response body.
+PUT	Creates or replaces a resource.
+DELETE	Requests deletion of a resource.
+OPTIONS	Asks which methods are supported.
+
+Client-controlled cookies can cause privilege escalation when the server trusts them.
