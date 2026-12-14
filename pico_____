@@ -42,3 +42,17 @@ steghide = is a tool which is used to extract the hidden information in a image.
 steghide extract -sf filename.jpg this is the command.
 
 sha256sum filename = used to calculate the checksum of the file.
+
+grep -aobE 'academy\{[^}]+\}' garden.jpg
+
+              
+grep	Searches for text patterns in files.
+-a	Treats binary files as text.
+-o	Prints only the matching portion.
+-b	Displays the byte offset where the match starts.
+-E	Enables Extended Regular Expressions (ERE).
+garden.jpg	The file being searched.
+
+zsteg is specifically useful for detecting hidden information in PNG and BMP images.
+  command: zstep -a filename
+
